@@ -1,1 +1,0 @@
-# elbasma-store
